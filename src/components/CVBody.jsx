@@ -2,6 +2,7 @@ import { FullName } from "./FullName";
 import { Email } from "./Email";
 import { Telephone } from "./Telephone";
 import { Education } from "./Education";
+import { Experience } from "./Experience";
 
 export function CVBody({ editMode }) {
   return (
@@ -11,6 +12,8 @@ export function CVBody({ editMode }) {
       <Telephone editMode={editMode} />
       <hr />
       <Education editMode={editMode} />
+      <hr />
+      <Experience editMode={editMode} />
     </div>
   );
 }
