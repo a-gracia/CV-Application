@@ -1,3 +1,3 @@
 export function Logo() {
-  return <p>CV Application</p>;
+  return <p className="logo">CV Application</p>;
 }
